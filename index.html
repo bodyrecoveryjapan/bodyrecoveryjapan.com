@@ -49,6 +49,9 @@ h2{font-size:clamp(28px,4vw,40px);font-weight:normal;margin:0 0 14px}
 .reel img{width:100%;height:380px;object-fit:cover;display:block}
 .reel span{position:absolute;left:0;right:0;bottom:0;padding:38px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;line-height:1.45;font-size:15px}
 .reel span::before{content:"▶ ";color:var(--accent)}
+.clip{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.clip video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#000}
+.clip figcaption{padding:14px 16px;color:var(--muted);line-height:1.55;font-size:15px}
 .loc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:26px}
 .loc .card{padding:28px}.loc .tag{letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-size:12px}
 details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-top:12px}
@@ -119,6 +122,8 @@ footer{border-top:1px solid var(--line);padding:30px 0 48px;color:var(--muted);f
     <h2 data-i18n="results_title">Sessions &amp; results</h2>
     <p class="sub" data-i18n="results_sub">Real photos from our public Instagram, @bodyrecovery_orlando — including before-and-after posture photos clients agreed to share. Individual results vary.</p>
     <div class="gallery">
+      <figure class="shot"><img src="assets/cupping-before-after-1.jpg" alt="Client back before and after a cupping session" loading="lazy"><figcaption><b data-i18n="g7_t">Cupping, before &amp; after</b><span data-i18n="g7_p">Client back photographed before and after a session with cupping therapy.</span></figcaption></figure>
+      <figure class="shot"><img src="assets/cupping-before-after-2.jpg" alt="Client back before and after cupping sessions" loading="lazy"><figcaption><b data-i18n="g8_t">Back recovery with cupping</b><span data-i18n="g8_p">Before and after photos shared by a Body Recovery client.</span></figcaption></figure>
       <figure class="shot"><a href="https://www.instagram.com/p/CxGJx36usm_/"><img src="assets/treatment-1.jpg" alt="Before and after posture photos"></a><figcaption><b data-i18n="g1_t">Posture, before &amp; after</b><span data-i18n="g1_p">Japanese Sports Massage Technique session — alignment checked in the mirror before and after.</span></figcaption></figure>
       <figure class="shot"><a href="https://www.instagram.com/p/CsU66F6NEWX/"><img src="assets/before-after.jpg" alt="Athlete back before and after cupping session"></a><figcaption><b data-i18n="g2_t">Athlete back recovery</b><span data-i18n="g2_p">Before and after a session with cupping marks visible on the back.</span></figcaption></figure>
       <figure class="shot"><a href="https://www.instagram.com/p/CqvZ8fFPr8C/"><img src="assets/treatment-2.jpg" alt="Body Recovery session photo"></a><figcaption><b data-i18n="g3_t">Hands-on care</b><span data-i18n="g3_p">Adjustment and manual work from our Orlando sessions.</span></figcaption></figure>
@@ -130,7 +135,15 @@ footer{border-top:1px solid var(--line);padding:30px 0 48px;color:var(--muted);f
 
   <section id="videos">
     <h2 data-i18n="videos_title">Watch a session</h2>
-    <p class="sub" data-i18n="videos_sub">Videos from our Instagram. Tap any card to watch the full reel.</p>
+    <p class="sub" data-i18n="videos_sub">Real before-and-after mobility checks from our sessions — press play to watch right here. More videos every week on Instagram.</p>
+    <div class="videos">
+      <figure class="clip"><video controls preload="none" playsinline poster="assets/session-1.jpg" src="assets/session-1.mp4"></video><figcaption data-i18n="sv1">Posture check, before &amp; after the session</figcaption></figure>
+      <figure class="clip"><video controls preload="none" playsinline poster="assets/session-2.jpg" src="assets/session-2.mp4"></video><figcaption data-i18n="sv2">Shoulder mobility check, before &amp; after</figcaption></figure>
+      <figure class="clip"><video controls preload="none" playsinline poster="assets/session-3.jpg" src="assets/session-3.mp4"></video><figcaption data-i18n="sv3">Forward-bend mobility, before &amp; after</figcaption></figure>
+      <figure class="clip"><video controls preload="none" playsinline poster="assets/session-4.jpg" src="assets/session-4.mp4"></video><figcaption data-i18n="sv4">Mobility check in the Orlando studio</figcaption></figure>
+      <figure class="clip"><video controls preload="none" playsinline poster="assets/session-5.jpg" src="assets/session-5.mp4"></video><figcaption data-i18n="sv5">Athlete posture check, before &amp; after</figcaption></figure>
+      <figure class="clip"><video controls preload="none" playsinline poster="assets/session-6.jpg" src="assets/session-6.mp4"></video><figcaption data-i18n="sv6">Arm and shoulder check, before &amp; after</figcaption></figure>
+    </div>
     <div class="videos">
       <a class="reel" href="https://www.instagram.com/reel/C6aERparhhO/"><img src="assets/reel-session.jpg" alt="Session video"><span data-i18n="v1">A session with myofascial release, cupping, adjustment and Japanese Seitai</span></a>
       <a class="reel" href="https://www.instagram.com/reel/DE5-RAYy6zz/"><img src="assets/reel-decomp.jpg" alt="Spinal decompression video"><span data-i18n="v2">Spinal decompression session in Orlando</span></a>
@@ -205,7 +218,7 @@ g3_t:"Cuidado manual",g3_p:"Ajuste e trabalho manual das nossas sessões em Orla
 g4_t:"Trabalho em pontos-gatilho",g4_p:"Trabalhando os nós que se formam em músculo muito exigido.",
 g5_t:"Treinamento e comunidade",g5_p:"Cursos Body Recovery de ajuste manual, liberação miofascial, ventosaterapia e Seitai.",
 g6_t:"Nosso espaço em Orlando",g6_p:"Dentro do estúdio Body Recovery Orlando.",
-videos_title:"Veja uma sessão",videos_sub:"Vídeos do nosso Instagram. Toque num card para assistir ao reel completo.",
+g7_t:"Ventosaterapia, antes e depois",g7_p:"Costas de cliente fotografadas antes e depois de uma sessão com ventosaterapia.",g8_t:"Recuperação das costas com ventosas",g8_p:"Fotos de antes e depois compartilhadas por um cliente Body Recovery.",videos_title:"Veja uma sessão",videos_sub:"Testes reais de mobilidade antes e depois das nossas sessões — aperte o play e assista aqui mesmo. Mais vídeos toda semana no Instagram.",sv1:"Teste de postura, antes e depois da sessão",sv2:"Teste de mobilidade dos ombros, antes e depois",sv3:"Mobilidade ao inclinar para a frente, antes e depois",sv4:"Teste de mobilidade no estúdio de Orlando",sv5:"Teste de postura de atleta, antes e depois",sv6:"Teste de braço e ombro, antes e depois",
 v1:"Sessão com liberação miofascial, ventosaterapia, ajuste e Seitai japonês",v2:"Sessão de descompressão da coluna em Orlando",v3:"Ajustes como parte da rotina Body Recovery",v4:"Cuidado com o corpo levado a sério, em toda sessão",
 loc_title:"Onde atendemos",loc1_tag:"Unidade Orlando",loc2_tag:"Segundo local",loc2_p:"Também atendemos em Deerfield Beach, Flórida, em dias agendados. Chame por e-mail ou Instagram para saber as próximas datas e o endereço exato do seu atendimento.",
 app_title:"O aplicativo Body Recovery Japan vem aí",app_p:"Um aplicativo para a rede inteira: escolha sua unidade, agende sua sessão e gerencie seus horários em português, inglês ou espanhol. Até o lançamento, o agendamento é por e-mail e Instagram — respondemos pessoalmente.",
@@ -242,7 +255,7 @@ g3_t:"Cuidado manual",g3_p:"Ajuste y trabajo manual de nuestras sesiones en Orla
 g4_t:"Trabajo en puntos gatillo",g4_p:"Trabajando los nudos que se forman en el músculo muy exigido.",
 g5_t:"Formación y comunidad",g5_p:"Cursos Body Recovery de ajuste manual, liberación miofascial, ventosaterapia y Seitai.",
 g6_t:"Nuestro espacio en Orlando",g6_p:"Dentro del estudio Body Recovery Orlando.",
-videos_title:"Mira una sesión",videos_sub:"Videos de nuestro Instagram. Toca una tarjeta para ver el reel completo.",
+g7_t:"Ventosaterapia, antes y después",g7_p:"Espalda de un cliente fotografiada antes y después de una sesión con ventosaterapia.",g8_t:"Recuperación de espalda con ventosas",g8_p:"Fotos de antes y después compartidas por un cliente de Body Recovery.",videos_title:"Mira una sesión",videos_sub:"Pruebas reales de movilidad antes y después de nuestras sesiones: pulsa play y míralas aquí mismo. Más videos cada semana en Instagram.",sv1:"Prueba de postura, antes y después de la sesión",sv2:"Prueba de movilidad de hombros, antes y después",sv3:"Movilidad al inclinarse hacia adelante, antes y después",sv4:"Prueba de movilidad en el estudio de Orlando",sv5:"Prueba de postura de atleta, antes y después",sv6:"Prueba de brazo y hombro, antes y después",
 v1:"Sesión con liberación miofascial, ventosaterapia, ajuste y Seitai japonés",v2:"Sesión de descompresión de la columna en Orlando",v3:"Ajustes como parte de la rutina Body Recovery",v4:"Cuidado del cuerpo en serio, en cada sesión",
 loc_title:"Dónde atendemos",loc1_tag:"Unidad Orlando",loc2_tag:"Segundo lugar",loc2_p:"También atendemos en Deerfield Beach, Florida, en días programados. Escríbenos por correo o Instagram para conocer las próximas fechas y la dirección exacta de tu cita.",
 app_title:"La aplicación Body Recovery Japan está en camino",app_p:"Una aplicación para toda la red: elige tu unidad, reserva tu sesión y gestiona tus citas en portugués, inglés o español. Hasta el lanzamiento, la reserva es por correo e Instagram: respondemos personalmente.",
